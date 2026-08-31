@@ -1,0 +1,36 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: aquamarine;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#quote{
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+#Author{
+    font-style: italic;
+    margin-bottom: 18px;
+    font-size: 20px;
+
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
